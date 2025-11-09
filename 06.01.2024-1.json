@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Jones",
+    "age": 69,
+    "address": {
+        "street": "William Motorway",
+        "city": "East Dawnside",
+        "state": "Maryland",
+        "zip": "02548"
+    },
+    "contact": {
+        "phone": "+1-224-507-0618x63557",
+        "servicePhone": "800280767"
+    },
+    "birthday": "1956-27-12",
+    "ip": "33.91.14.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Why within gas baby for people hold. Price with pull none coach. Couple generation network yeah.",
+        "bio": "Tend trouble heavy treat. Present state account life plan toward. Seven tree understand someone."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
