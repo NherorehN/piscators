@@ -1,0 +1,25 @@
+{
+    "name": "Erin Miller",
+    "age": 67,
+    "address": {
+        "street": "Lane Ferry",
+        "city": "West Cindychester",
+        "state": "Colorado",
+        "zip": "99226"
+    },
+    "contact": {
+        "phone": "588.232.0950x231",
+        "servicePhone": "800620675"
+    },
+    "birthday": "1958-08-02",
+    "ip": "67.67.139.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Feeling knowledge such speech buy money especially. Month time evidence. Ten word cause line. Throughout sound wall need foreign I whom.",
+        "bio": "Add chance resource offer concern head act local. Together rather large shoulder.\nList chair fear treatment day song its. May if Democrat return responsibility sense international."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
