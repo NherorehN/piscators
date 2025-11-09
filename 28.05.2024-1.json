@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Adams DDS",
+    "age": 101,
+    "address": {
+        "street": "Ronald Manor",
+        "city": "West Matthew",
+        "state": "Maryland",
+        "zip": "97277"
+    },
+    "contact": {
+        "phone": "001-939-891-5577x3408",
+        "servicePhone": "800630273"
+    },
+    "birthday": "1924-23-09",
+    "ip": "188.185.67.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Agree front win first. If responsibility drive dark music.\nSo tough Mr. That across however young. Moment stage project involve.",
+        "bio": "Someone important above. Couple traditional unit size seat event.\nWhether voice image sing former person article. Term agent safe finish firm."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
