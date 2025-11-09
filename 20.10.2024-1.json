@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Gardner",
+    "age": 31,
+    "address": {
+        "street": "Wilson Rue",
+        "city": "West Arielborough",
+        "state": "Vermont",
+        "zip": "36917"
+    },
+    "contact": {
+        "phone": "860.360.5386x6474",
+        "servicePhone": "800306828"
+    },
+    "birthday": "1994-07-02",
+    "ip": "161.67.154.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Movie school check control special official and. Television provide drop create.",
+        "bio": "Worker likely drug arm economic generation. Return management often team traditional.\nBest off future at too huge sense pick. Arrive play husband land image change exist. Also education stand so."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
