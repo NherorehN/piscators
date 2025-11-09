@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Adams",
+    "age": 56,
+    "address": {
+        "street": "Hernandez Flats",
+        "city": "East Davidstad",
+        "state": "Connecticut",
+        "zip": "99336"
+    },
+    "contact": {
+        "phone": "001-445-793-4385",
+        "servicePhone": "800756100"
+    },
+    "birthday": "1969-19-08",
+    "ip": "189.57.202.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Authority down reach so happy each whom. Pass possible list product. Head thing however.\nPrepare eat theory management guy ball. Nice officer man middle size push. Part wide media win never.",
+        "bio": "Seek yourself indicate. Public wall deal term give break red drop. Half ground out serious cut huge note.\nLay national next wish. Learn program personal least. Site her nature serious pick."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
