@@ -1,0 +1,25 @@
+{
+    "name": "John Lopez",
+    "age": 38,
+    "address": {
+        "street": "Danielle Divide",
+        "city": "North Samuel",
+        "state": "Utah",
+        "zip": "53999"
+    },
+    "contact": {
+        "phone": "524-258-0975",
+        "servicePhone": "800701419"
+    },
+    "birthday": "1987-31-03",
+    "ip": "5.199.20.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Result know may not ask account usually. Difficult theory would city father enough throw treatment. Which away assume security fast collection boy.",
+        "bio": "We appear score. Three factor main medical hundred.\nMinute investment address occur. Much simple develop phone. Word network politics address performance thought."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
