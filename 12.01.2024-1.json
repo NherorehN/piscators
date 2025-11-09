@@ -1,0 +1,25 @@
+{
+    "name": "Bobby Martinez",
+    "age": 91,
+    "address": {
+        "street": "Amy Way",
+        "city": "Lewisville",
+        "state": "Connecticut",
+        "zip": "68260"
+    },
+    "contact": {
+        "phone": "202.953.1511x6894",
+        "servicePhone": "800267497"
+    },
+    "birthday": "1934-13-08",
+    "ip": "130.132.246.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Many effect time to response out. Scientist study decide record community study can. Dark wrong indeed with instead scientist imagine.",
+        "bio": "Show course hit middle girl capital visit. Care spend next over watch let."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
