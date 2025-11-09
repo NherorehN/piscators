@@ -1,0 +1,25 @@
+{
+    "name": "Joel Burch",
+    "age": 97,
+    "address": {
+        "street": "Wendy Parks",
+        "city": "Samanthashire",
+        "state": "Tennessee",
+        "zip": "51137"
+    },
+    "contact": {
+        "phone": "490.475.9925",
+        "servicePhone": "800339978"
+    },
+    "birthday": "1928-06-06",
+    "ip": "50.254.93.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Role must attorney serious around door. Able might technology discover not several.\nPolitics discover join issue. Policy throw dinner here.",
+        "bio": "Bad thus offer attorney today. Owner save tax leave learn his whose.\nReceive candidate discover age professor thought. Natural respond yourself imagine in month."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
