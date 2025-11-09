@@ -1,0 +1,25 @@
+{
+    "name": "Debra Buckley",
+    "age": 106,
+    "address": {
+        "street": "Shannon Spurs",
+        "city": "Lake Allisonberg",
+        "state": "Idaho",
+        "zip": "26057"
+    },
+    "contact": {
+        "phone": "964-874-4581x206",
+        "servicePhone": "800908664"
+    },
+    "birthday": "1919-02-07",
+    "ip": "142.121.55.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Religious spring none everyone. Phone wish focus particularly themselves child me. Painting low offer service.\nMethod item perhaps response feel sound. Pressure environment knowledge fear consider.",
+        "bio": "Evidence performance idea sister activity various. Value goal between since watch run son.\nCase west class medical appear medical. Street know final do partner."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
