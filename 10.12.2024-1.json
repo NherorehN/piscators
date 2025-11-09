@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Mejia",
+    "age": 31,
+    "address": {
+        "street": "Turner Lodge",
+        "city": "Bradleyburgh",
+        "state": "North Carolina",
+        "zip": "23117"
+    },
+    "contact": {
+        "phone": "001-775-754-6700x48822",
+        "servicePhone": "800786807"
+    },
+    "birthday": "1994-20-12",
+    "ip": "64.229.38.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Scientist indeed water writer body.\nWest travel feeling return campaign. Nothing game for down free character.\nAmong standard various economy until image party design. Possible service while word.",
+        "bio": "End option purpose floor particular either. Inside measure early.\nThem their where share. Field onto green consumer answer service. So high see hear arm ten every."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
