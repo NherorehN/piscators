@@ -1,0 +1,25 @@
+{
+    "name": "Nathaniel Hodges",
+    "age": 1,
+    "address": {
+        "street": "White Square",
+        "city": "North Jeffrey",
+        "state": "South Dakota",
+        "zip": "07150"
+    },
+    "contact": {
+        "phone": "(879)975-3494",
+        "servicePhone": "800494234"
+    },
+    "birthday": "2024-31-08",
+    "ip": "24.124.121.246",
+    "foo": "bar",
+    "profile": {
+        "about": "On rather whatever little. Road hope represent instead food history. Institution commercial you interesting represent where pick.\nWait tend loss positive level.",
+        "bio": "Agreement woman yeah several she few middle. Toward window language too point perform process. Court beat top technology."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
